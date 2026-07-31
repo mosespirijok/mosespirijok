@@ -1,16 +1,14 @@
-## Hi there 👋
+## About me
 
-<!--
-**mosespirijok/mosespirijok** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BSc Electrical Engineering student at ETH Zurich exploring embedded systems and hardware-oriented programming. I am fascinated by how electronics, digital circuits and software come together in real-world systems.
 
-Here are some ideas to get you started:
+## Technologies & Tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Programming:** C/C++, Python
+- **Embedded:** ESP32, PlatformIO, ESP-IDF
+- **Software Engineering:** Git, GitHub Actions (CI/CD), Unit Testing (Pytest)
+- **Engineering Tools:** Siemens NX, Autodesk Fusion 360, LaTeX
+
+## Current Focus
+
+Writing clean embedded code with automated testing for microcontrollers.
