@@ -1,14 +1,9 @@
 ## About me
-
-BSc Electrical Engineering student at ETH Zurich exploring embedded systems and hardware-oriented programming. I am fascinated by how electronics, digital circuits and software come together in real-world systems.
+BSc Electrical Engineering student at ETH Zurich exploring embedded systems and hardware-oriented programming. 
+My long-term academic goal is a Master's in Biomedical Engineering. I am particularly interested in how electrical engineering principles (like embedded systems and digital signal processing) are applied in audiology and neural prosthetics.
 
 ## Technologies & Tools
-
-- **Programming:** C/C++, Python
-- **Embedded:** ESP32, PlatformIO, ESP-IDF
-- **Software Engineering:** Git, GitHub Actions (CI/CD), Unit Testing (Pytest)
-- **Engineering Tools:** Siemens NX, Autodesk Fusion 360, LaTeX
-
-## Current Focus
-
-Writing clean embedded code with automated testing for microcontrollers.
+* **Programming:** C/C++, Python
+* **Embedded:** ESP32, PlatformIO, ESP-IDF
+* **Software Engineering:** Git, Unit Testing (Pytest)
+* **Engineering Tools:** Siemens NX, Autodesk Fusion 360, LaTeX
